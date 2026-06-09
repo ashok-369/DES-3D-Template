@@ -1,0 +1,6 @@
+{
+  "name": "Spline 3D Spotlight Integration",
+  "description": "An integration of 3D Spline scene component and spotlight styling built in React, TypeScript and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_API"]
+}
